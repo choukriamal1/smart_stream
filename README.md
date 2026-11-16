@@ -794,3 +794,24 @@ Garde un tableau des `id` (section 8) et vérifie dans la console avec `document
 | Recherche instantanée | `searchChannels()` |
 | Git, branches, Conventional Commits | section 11 |
 | Tailwind uniquement | section 9 |
+
+
+
+
+
+###Les bonnes pratiques du git commandes:
+Prefix:
+---------------------------------------------------------------------------------------------------------
+| Prefix      | Meaning                                      | Example                                  |
+|-------------|----------------------------------------------|------------------------------------------|
+| feat:       | A new feature added                          | feat: add login page                     |
+| fix:        | A bug fix                                    | fix: correct navbar alignment            |
+| style:      | CSS or formatting changes, no logic change   | style: update button colors              |
+| docs:       | Documentation changes                        | docs: update README                      |
+--> OTHER:--------
+| refactor:   | Code restructured, no new feature or fix     | refactor: clean up footer component      |
+| chore:      | Config, setup, or maintenance tasks          | chore: add .gitignore                    |
+| test:       | Adding or updating tests                     | test: add navbar unit tests              |
+| perf:       | Performance improvement                      | perf: optimize image loading             |
+| revert:     | Reverting a previous commit                  | revert: feat: add login page             |
+
